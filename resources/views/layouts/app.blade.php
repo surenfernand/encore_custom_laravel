@@ -42,7 +42,6 @@
             width: 220px;
 
             box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
-            padding-top: 60px;
             transition: transform 0.3s ease;
             z-index: 1000;
         }
@@ -54,7 +53,7 @@
         .content {
             margin-left: 220px;
             transition: margin-left 0.3s ease;
-            padding: 20px;
+            padding: 10px;
         }
 
         .content.expanded {
@@ -90,6 +89,19 @@
             border-width: 2px;
 
         }
+
+        .main_font {
+            font-family: "Inter", -apple-system, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            font-weight: 700;
+            font-size: small;
+
+        }
+
+        .gridjs-container,
+        .gridjs-container * {
+            border-radius: 0 !important;
+            font-size: 0.8rem !important;
+        }
     </style>
 </head>
 
@@ -117,16 +129,16 @@
     </nav>
 
     <div class="sidebar" id="sidebar" style="z-index: 9999;">
-        <div class="text-center py-3 px-3">
+        <div class="text-center py-5 px-3 pt-2">
             <img class="logo-zoom" src="https://encorecustom.com/cdn/shop/files/Group_41302.svg?v=1702373576&width=600" alt="encore">
         </div>
-        <a href="#"><i class="bi bi-speedometer2 me-2"></i> Dashboard</a>
-        <a href="#"><i class="bi bi-basket me-2"></i> Orders</a>
-        <a href="#"><i class="bi bi-box-seam me-2"></i> Inventory</a>
-        <a href="#"><i class="bi bi-credit-card-2-front me-2"></i> Payments</a>
-        <a href="#"><i class="bi bi-people me-2"></i> Customers</a>
-        <a href="#"><i class="bi bi-bar-chart-line me-2"></i> Reports</a>
-        <a href="#"><i class="bi bi-gear me-2"></i> Settings</a>
+        <a href="#"><i class="bi bi-speedometer2 mx-2"></i> Dashboard</a>
+        <a href="#"><i class="bi bi-basket mx-2"></i> Orders</a>
+        <a href="#"><i class="bi bi-box-seam mx-2"></i> Inventory</a>
+        <a href="#"><i class="bi bi-credit-card-2-front mx-2"></i> Payments</a>
+        <a href="#"><i class="bi bi-people mx-2"></i> Customers</a>
+        <a href="#"><i class="bi bi-bar-chart-line mx-2"></i> Reports</a>
+        <a href="#"><i class="bi bi-gear mx-2"></i> Settings</a>
     </div>
 
     <div class="content" id="content">
@@ -182,14 +194,14 @@
                 "Pulse"
             ]
         ],
-        search: true,
+        search: false,
         sort: true,
         pagination: {
             enabled: true,
             limit: 5
         },
         className: {
-            table: "table table-striped table-hover align-middle mb-0"
+            table: "table table-striped table-hover align-middle mb-0 rounded-0"
         },
         style: {
             td: {

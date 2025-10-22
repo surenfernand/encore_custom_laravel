@@ -5,14 +5,14 @@
 @section('content')
 <div class="container-fluid pt-4" style="margin-top: 50px;">
 
-    <div class="card mb-3" style="border: none;">
+    <div class="card mb-3 rounded-0" style="border: none;">
         <div class="card-body">
             <div class="d-flex justify-content-between">
                 <div class="d-flex gap-2">
-                    <select class="form-select form-select-sm" style="font-size: 0.7rem !important;">
+                    <select class="form-select form-select-sm rounded-pill" style="font-size: 0.7rem !important; min-width: 170px;">
                         <option>Number of Product | All</option>
                     </select>
-                    <select class="form-select form-select-sm">
+                    <select class="form-select form-select-sm rounded-pill" style="font-size: 0.7rem !important;">
                         <option>Total Product | All</option>
                     </select>
                 </div>
@@ -25,103 +25,31 @@
     </div>
 
 
-    <div class="d-flex justify-content-between mb-3">
+    <div class="card mb-3 rounded-0" style="border: none;">
+        <div class="card-body d-flex justify-content-between align-items-center">
 
-        <ul class="nav nav-pills mb-3 fs-6">
-            <li class="nav-item"><a class="nav-link active p-1" href="#">All</a></li>
-            <li class="nav-item"><a class="nav-link p-1 font-small" href="#">Active</a></li>
-            <li class="nav-item"><a class="nav-link p-1 font-small" href="#">Draft</a></li>
-            <li class="nav-item"><a class="nav-link  p-1 font-small" href="#">Achieved</a></li>
-        </ul>
+            <div class="d-flex gap-2">
+                <span class="badge p-2" style="color: #6b7280; background-color: #dfdfdfff;">All</span>
+                <span class="badge p-2" style="color: #6b7280;">Active</span>
+                <span class="badge p-2" style="color: #6b7280;">Draft</span>
+                <span class="badge p-2" style="color: #6b7280;">Achieved</span>
+            </div>
 
-        <div>
-            <button class="btn btn-outline-secondary">Export</button>
-            <button class="btn btn-outline-secondary">Import</button>
+
+            <div class="d-flex gap-2">
+                <button class="btn btn-outline-secondary btn-sm main_font px-2" >Export</button>
+                <button class="btn btn-outline-secondary btn-sm main_font px-2">Import</button>
+            </div>
         </div>
+
+        <div id="productTable" class="table-responsive"></div>
+        <table class="table mb-0">
+        
+        </table>
     </div>
 
 
-    <div id="productTable" class="table-responsive shadow-sm rounded p-2"></div>
-    <table class="table mb-0">
-        <thead class="table-light">
-            <tr>
-                <th style="width: 40px;"></th>
-                <th>Product</th>
-                <th>Status</th>
-                <th>Inventory</th>
-                <th>Sales Channels</th>
-                <th>Markets</th>
-                <th>Category</th>
-                <th>Vendor</th>
-                <th style="width: 60px;"></th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td><input type="checkbox" class="form-check-input"></td>
-                <td>
-                    <div class="d-flex align-items-center gap-2">
-                        <img src="https://via.placeholder.com/40" class="rounded" alt="product">
-                        <div>
-                            <strong>Men's Pro Long Sleeve</strong><br>
-                            <small class="text-muted">Performance Shirt in DezTek Lite</small>
-                        </div>
-                    </div>
-                </td>
-                <td><span class="badge bg-secondary">Draft</span></td>
-                <td>0 In Stock</td>
-                <td>5</td>
-                <td>2</td>
-                <td>Activewear Tops</td>
-                <td>Encore</td>
-                <td class="text-center">
-                    <i class="bi bi-eye cursor-pointer" data-bs-toggle="collapse" data-bs-target="#variant1"></i>
-                </td>
-            </tr>
 
-            <!-- Collapsible Variants -->
-            <tr id="variant1" class="collapse bg-light">
-                <td colspan="9">
-                    <div class="table-responsive">
-                        <table class="table table-sm table-hover mb-0">
-                            <thead class="table-light">
-                                <tr>
-                                    <th>Variants</th>
-                                    <th>Size</th>
-                                    <th>Stock</th>
-                                    <th>Price</th>
-                                    <th>Discount</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td>Aqua</td>
-                                    <td>M</td>
-                                    <td>23</td>
-                                    <td>$68</td>
-                                    <td>0</td>
-                                </tr>
-                                <tr>
-                                    <td>Blue</td>
-                                    <td>L</td>
-                                    <td>10</td>
-                                    <td>$68</td>
-                                    <td>0</td>
-                                </tr>
-                                <tr>
-                                    <td>Black</td>
-                                    <td>S</td>
-                                    <td>10</td>
-                                    <td>$68</td>
-                                    <td>0</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
 </div>
 
 </div>
